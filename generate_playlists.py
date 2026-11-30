@@ -32,7 +32,7 @@ REGION_MAP = {
     'in': 'India', 'jp': 'Japan', 'kr': 'South Korea', 'au': 'Australia'
 }
 
-TOP_REGIONS = ['United States', 'Canada', 'United Kingdom']
+TOP_REGIONS = ['United States', 'Canada', 'Brazil']
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 logger = logging.getLogger(__name__)
